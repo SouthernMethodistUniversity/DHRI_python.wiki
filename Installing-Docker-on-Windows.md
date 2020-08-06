@@ -1,0 +1,7 @@
+Download Docker from the following link [https://docs.docker.com/docker-for-windows/install/](https://docs.docker.com/docker-for-windows/install/) by selecting “Download from Docker Hub” and then selecting “Get Stable” 
+
+The pop-up will install in the corner or under “Downloads”.  Once this file finishes downloading, open the file by double clicking it or right clicking and selecting “Open”. 
+
+If Windows asks for permissions to allow Docker to make changes to your device, hit yes. 
+
+When the installation completes, it may say “Installation succeeded”.  Feel free to hit the Close button below this. 
