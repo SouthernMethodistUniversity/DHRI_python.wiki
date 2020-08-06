@@ -1,0 +1,1 @@
+Once you have launched Docker [instructions here](Setting up Jupyter in Docker), 
