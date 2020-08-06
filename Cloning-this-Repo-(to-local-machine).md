@@ -1,3 +1,5 @@
+*This is not needed for this tutorial, see [[Editing Cloning this Repo|Cloning this Repo (inside Docker container)]]
+
 ## Using Git
 
 Open Terminal (Mac/Linux) or Command Prompt (Windows) by searching for it by name on your computer. On Mac, the search icon is located at the top right of the screen and on Windows, the search icon is located at the bottom left. Windows users can also hit the Windows key and type `cmd`. 
@@ -18,4 +20,8 @@ Click the Code button at the top of this page.
 
 Click on the drop down on the green button and select "Download ZIP".
 
-Unzip the file, and move it to Desktop by dragging and dropping it from Downloads. 
+Unzip the file, and move it to Desktop by dragging and dropping it from Downloads.
+
+## Binding to Docker (Non-trivial)
+
+You might want to bind the repository to a Docker container. To do that on Windows or Mac, you need to open you Docker Desktop Dashboard (right -click on the small whale/ship icon). From there you can select the gear icon at the top. Then select Resources > File Sharing and click to add the path to the folder you wish to mount to the container.
