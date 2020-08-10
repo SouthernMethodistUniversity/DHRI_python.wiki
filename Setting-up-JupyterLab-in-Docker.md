@@ -25,6 +25,8 @@ Executing the command: jupyter lab
 
  
 
-Next, open your browser and in the search bar, type “http://localhost:8888/?token=”, and then copy the token generated and paste it. Windows users can copy and paste the token code directly from the command line into the address bar if you wish by dragging and copying with Ctrl+C.
+Next, open your browser and in the search bar, type “http://localhost:8888/?token=”, and then copy the token generated and paste it. The token is the 30-character long series of numbers and letters as seen in the link below. Alternatively, you can copy the last link directly from your terminal ( in this case, http://127.0.0.1:8888/?token=c44f4c68e95e6e5d77489cd3dab5bfa875f3d8848a446e23 ) and paste it into the browser. Do not copy the above link! Rather, copy the link that is in _**your**_ terminal. 
+
+Windows users can copy and paste the token code directly from the command line into the address bar if you wish by dragging and copying with Ctrl+C.
 
 You should now see a Jupyter home page.
