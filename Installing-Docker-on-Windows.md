@@ -7,3 +7,5 @@ The pop-up will install in the corner or under “Downloads”.  Once this file 
 If Windows asks for permissions to allow Docker to make changes to your device, hit yes. 
 
 When the installation completes, it may say “Installation succeeded”.  Feel free to hit the Close button below this. 
+
+Then go here [[Setting up JupyterLab in Docker|Setting up JupyterLab in Docker]]
