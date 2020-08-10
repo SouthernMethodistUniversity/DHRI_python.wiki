@@ -2,26 +2,25 @@ Now, open Terminal (Mac) or Command Prompt (Windows) by searching for it by name
 
 If you are a Windows user, you will want to make sure Docker has actually started.  To do this. Hit the small up arrow next to where your Wifi and volume icons are located.  Hover over the small whale icon for Docker, and if it is running, it will say “Docker is running”.  If it says anything else, hit the Windows key or hit the Windows icon in the bottom-left of your screen and type Docker.  Then select Docker or Docker Desktop.  This will start up Docker. 
 
-Once it has opened, type `docker run -p 8888:8888 jupyter/datascience-notebook` and hit enter. It should look like this: 
+Once it has opened, type `docker run --rm -p 8888:8888 -e JUPYTER_ENABLE_LAB=yes jupyter/datascience-notebook` and hit enter. It should look like this: 
 
 ```
-U:\>docker run -p 8888:8888 jupyter/datascience-notebook
-Executing the command: jupyter notebook
-[I 22:13:24.483 NotebookApp] Writing notebook server cookie secret to /home/jovyan/.local/share/jupyter/runtime/notebook_cookie_secret
-[I 22:13:24.978 NotebookApp] JupyterLab extension loaded from /opt/conda/lib/python3.8/site-packages/jupyterlab
-[I 22:13:24.978 NotebookApp] JupyterLab application directory is /opt/conda/share/jupyter/lab
-[I 22:13:24.980 NotebookApp] Serving notebooks from local directory: /home/jovyan
-[I 22:13:24.980 NotebookApp] The Jupyter Notebook is running at:
-[I 22:13:24.980 NotebookApp] http://f96470f594f1:8888/?token=28d122f94097ce601e31c20d080f870e7cd35b332230da75
-[I 22:13:24.980 NotebookApp]  or http://127.0.0.1:8888/?token=28d122f94097ce601e31c20d080f870e7cd35b332230da75
-[I 22:13:24.980 NotebookApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
-[C 22:13:24.984 NotebookApp]
+Executing the command: jupyter lab
+[I 18:24:51.655 LabApp] Writing notebook server cookie secret to /home/jovyan/.local/share/jupyter/runtime/notebook_cookie_secret
+[I 18:24:52.085 LabApp] JupyterLab extension loaded from /opt/conda/lib/python3.8/site-packages/jupyterlab
+[I 18:24:52.085 LabApp] JupyterLab application directory is /opt/conda/share/jupyter/lab
+[I 18:24:52.088 LabApp] Serving notebooks from local directory: /home/jovyan
+[I 18:24:52.088 LabApp] The Jupyter Notebook is running at:
+[I 18:24:52.088 LabApp] http://6dd98c082d46:8888/?token=c44f4c68e95e6e5d77489cd3dab5bfa875f3d8848a446e23
+[I 18:24:52.088 LabApp]  or http://127.0.0.1:8888/?token=c44f4c68e95e6e5d77489cd3dab5bfa875f3d8848a446e23
+[I 18:24:52.088 LabApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[C 18:24:52.091 LabApp]
 
     To access the notebook, open this file in a browser:
         file:///home/jovyan/.local/share/jupyter/runtime/nbserver-6-open.html
     Or copy and paste one of these URLs:
-        http://f96470f594f1:8888/?token=28d122f94097ce601e31c20d080f870e7cd35b332230da75
-     or http://127.0.0.1:8888/?token=28d122f94097ce601e31c20d080f870e7cd35b332230da75
+        http://6dd98c082d46:8888/?token=c44f4c68e95e6e5d77489cd3dab5bfa875f3d8848a446e23
+     or http://127.0.0.1:8888/?token=c44f4c68e95e6e5d77489cd3dab5bfa875f3d8848a446e23
 ```
 
  
