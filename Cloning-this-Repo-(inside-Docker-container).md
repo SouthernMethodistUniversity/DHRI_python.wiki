@@ -1,6 +1,6 @@
 *This method is only recommended for this tutorial, see [[Cloning this Repo (to local machine)|Cloning this Repo (to local machine)]] for instructions on how to this outside the container.*
 
-Once you have launched Docker and connected to Jupyter, [[instructions here|Setting up Jupyter in Docker]], click the "New" menu on the far right and select terminal. This will open a terminal in a new tab.
+Once you have launched Docker and connected to Jupyter, [[instructions here|Setting up Jupyter in Docker]], on the Launcher under "Other" and select terminal. This will open a terminal in a new tab.
 
 Click over to this tab and type `git clone https://github.com/SouthernMethodistUniversity/Text_Mining_Python.git`
 
